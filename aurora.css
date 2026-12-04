@@ -1,0 +1,116 @@
+:root {
+  --aurora-accent: #ff4d9e;
+  --aurora-accent-2: #c084fc;
+  --aurora-bg: #0a0a0f;
+  --aurora-glass: rgba(255, 255, 255, 0.06);
+  --aurora-border: rgba(255, 255, 255, 0.1);
+  --aurora-blur: 18px;
+  --aurora-radius: 16px;
+  --aurora-font: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Base */
+.aurora-card,
+.aurora-btn,
+.aurora-badge {
+  font-family: var(--aurora-font);
+  box-sizing: border-box;
+}
+
+/* Glass Card */
+.aurora-card {
+  background: var(--aurora-glass);
+  backdrop-filter: blur(var(--aurora-blur));
+  -webkit-backdrop-filter: blur(var(--aurora-blur));
+  border: 1px solid var(--aurora-border);
+  border-radius: var(--aurora-radius);
+  padding: 1.75rem;
+  color: #f0f0f5;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.aurora-card:hover {
+  border-color: rgba(255, 77, 158, 0.35);
+  box-shadow: 0 12px 40px rgba(255, 77, 158, 0.12);
+  transform: translateY(-3px);
+}
+
+.aurora-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.aurora-card p {
+  margin: 0;
+  color: #a0a0b0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Neon Button */
+.aurora-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.6rem;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, var(--aurora-accent), #e11d74);
+  color: white;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 20px rgba(255, 77, 158, 0.3);
+}
+
+.aurora-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(255, 77, 158, 0.45);
+}
+
+.aurora-btn:active {
+  transform: translateY(0);
+}
+
+.aurora-btn-outline {
+  background: transparent;
+  border: 1px solid var(--aurora-border);
+  color: #f0f0f5;
+  box-shadow: none;
+}
+
+.aurora-btn-outline:hover {
+  border-color: var(--aurora-accent);
+  color: var(--aurora-accent);
+  box-shadow: 0 0 20px rgba(255, 77, 158, 0.15);
+}
+
+/* Neon Text */
+.aurora-text {
+  background: linear-gradient(135deg, var(--aurora-accent), var(--aurora-accent-2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Badge */
+.aurora-badge {
+  display: inline-block;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(255, 77, 158, 0.15);
+  color: var(--aurora-accent);
+  border: 1px solid rgba(255, 77, 158, 0.25);
+}
+
+/* Utility */
+.aurora-glow {
+  box-shadow: 0 0 30px rgba(255, 77, 158, 0.35);
+}

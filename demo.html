@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora UI — Demo</title>
+  <link rel="stylesheet" href="aurora.css">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #0a0a0f;
+      color: #f0f0f5;
+      font-family: Inter, system-ui, sans-serif;
+      padding: 3rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2.5rem;
+    }
+    h1 { margin: 0; font-size: 2.5rem; }
+    .row { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; width: 100%; max-width: 900px; }
+  </style>
+</head>
+<body>
+  <h1 class="aurora-text">Aurora UI</h1>
+  <p style="color:#a0a0b0; margin:0">Pure CSS neon + glass components</p>
+
+  <div class="row">
+    <button class="aurora-btn">Primary Button</button>
+    <button class="aurora-btn aurora-btn-outline">Outline</button>
+    <span class="aurora-badge">New</span>
+  </div>
+
+  <div class="grid">
+    <div class="aurora-card">
+      <h3>Glass Card</h3>
+      <p>Realistic blur with soft neon accents. Perfect for modern dark interfaces.</p>
+    </div>
+    <div class="aurora-card">
+      <h3>Hover me</h3>
+      <p>Subtle lift and glow on interaction. Fully keyboard accessible.</p>
+    </div>
+    <div class="aurora-card">
+      <h3>Zero JS</h3>
+      <p>Everything works with pure CSS. Drop the file and go.</p>
+    </div>
+  </div>
+</body>
+</html>
